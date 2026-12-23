@@ -22,7 +22,7 @@ A motivating example is [Uzbekistan's 2026 alphabet law, O‘RQ-1184](https://le
 | BM25 + time | No | Yes |
 | Normalized BM25 + time | Yes | Yes |
 
-The time-aware methods currently filter metadata, **not** TimelyRAG-style clause-level temporal reranking. Dense encoder training, abstention, and a larger audited dataset are future work.
+The time-aware methods currently filter metadata, **not** TimelyRAG-style clause-level temporal reranking. Dense encoder training, calibrated confidence or abstention beyond the current rule-based checks, and a larger independently audited dataset remain future work.
 
 ## Run
 
