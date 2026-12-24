@@ -4,6 +4,7 @@
 
 [![Python tests](https://github.com/alproger/ScriptTime-UZ/actions/workflows/tests.yml/badge.svg)](https://github.com/alproger/ScriptTime-UZ/actions/workflows/tests.yml)  
 [O‘zbekcha](README_UZ.md) · [Experiment design](docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](docs/CHALLENGE_SUITE_DATA_CARD.md) · [Development report](results/ADVERSARIAL_DEVELOPMENT_REPORT_2026-10-29.md)
+**Research report (24 December 2026):** [English](docs/research/ARTICLE_EN.md) · [O‘zbekcha](docs/research/ARTICLE_UZ.md) · [Русский](docs/research/ARTICLE_RU.md)
 
 Can a search system retrieve the version of a document that applied on a given date when an Uzbek query and its evidence use different scripts? This Python prototype separates **when a document was available** from **when a rule applied**.
 
