@@ -6,6 +6,8 @@
 [O‘zbekcha](README_UZ.md) · [Experiment design](docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](docs/CHALLENGE_SUITE_DATA_CARD.md) · [Development report](results/ADVERSARIAL_DEVELOPMENT_REPORT_2026-10-29.md)
 **Research report (24 December 2026):** [English](docs/research/ARTICLE_EN.md) · [O‘zbekcha](docs/research/ARTICLE_UZ.md) · [Русский](docs/research/ARTICLE_RU.md)
 
+**Download PDF:** [English](docs/research/ARTICLE_EN.pdf) · [O‘zbekcha](docs/research/ARTICLE_UZ.pdf) · [Русский](docs/research/ARTICLE_RU.pdf)
+
 Can a search system retrieve the version of a document that applied on a given date when an Uzbek query and its evidence use different scripts? This Python prototype separates **when a document was available** from **when a rule applied**.
 
 > Independent, early-stage research. The experiments use author-prepared development data and await independent review. This repository contains lexical retrieval baselines and no trained model. It provides no legal advice.
