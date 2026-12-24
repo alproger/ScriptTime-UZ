@@ -8,6 +8,8 @@
 
 **Download PDF:** [English](docs/research/ARTICLE_EN.pdf) · [O‘zbekcha](docs/research/ARTICLE_UZ.pdf) · [Русский](docs/research/ARTICLE_RU.pdf)
 
+**Supplementary evidence:** [Download the source audit, revised question set, and reproducibility scripts/results (ZIP)](docs/research/ScriptTime-UZ_Preprint_Supplement.zip).
+
 Can a search system retrieve the version of a document that applied on a given date when an Uzbek query and its evidence use different scripts? This Python prototype separates **when a document was available** from **when a rule applied**.
 
 > Independent, early-stage research. The experiments use author-prepared development data and await independent review. This repository contains lexical retrieval baselines and no trained model. It provides no legal advice.
